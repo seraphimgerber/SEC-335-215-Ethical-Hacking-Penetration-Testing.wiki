@@ -1,5 +1,3 @@
-# NMAP Techniques and Flags
-
 ## Host Discovery
 - `-sn` : Ping scan (no port scan)
 - `-Pn` : Skip host discovery, assume host is up
