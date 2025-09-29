@@ -17,6 +17,7 @@ A:
 Password-guessing tools use wordlists/dictionaries to test combinations of usernames and passwords. Many files are available to download but crawling websites is a useful way to gather words/usernames that may be uniquely associated with a particular organization. 
 
 **cewl**
+
 The Custom Wordlist Generator(cewl) included in Kali, crawls websites and creates a custom wordlist.  Spend some time reading the man page.  You will need to play with the depth flag to single out a member's biography.  Cewl has some issues and we will work through them as they appear.
 Use cewl to create a custom wordlist for the shire bio pages of Frodo, Pippin, Bilbo and Samwise from http://10.0.5.21/bios. Make sure you crawl the full page as opposed to the shortened version.
 
@@ -27,9 +28,11 @@ In the interest of time, we will be making a small list.  To do so:
 * Create a smaller variant of the original where you've trimmed out words that will not likely be a password. (The, and, is, from….)
 
 **Mangling the Wordlist**
+
 Making variants of your list of plaintext words is useful.  Cagey users want an easy to remember password but they also want to obfuscate it just a bit to feel secure.
 
 **rsmangler**
+
 rsmangler is a tool that takes wordlists and "mangles" them by adding, leet speak, numbers, years, mix case, special characters and various other flags.
 
 Read the man page for rsmangler: Note that switches disable certain "mangles." Select the 4-5 most unique words for each of the target users (so, create 4 lists total). Run rsmangler on each list - in the interest of time.
