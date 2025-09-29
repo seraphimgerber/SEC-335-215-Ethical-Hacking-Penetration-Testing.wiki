@@ -1,3 +1,42 @@
 ## Lab 5.1 - Password Guessing
 
 Last week, during an exploit demonstration, we performed a hydra attack against the samwise account on cupcake.  This week, we will extend this sort of informed guessing attack against another target.  Trying to acquire easy to guess usernames/passwords is often the first step in the exploitation stage.  This is different from brute-force attempts which can be very processor-intensive, take a very long time and may not yield results.
+
+---
+
+### Part 1 - NSLookup
+
+Q: Remember, that trick of using a specific DNS server (the one on shire), to lookup a hostname or reverse lookup an IP address? The host we are interested in has the IP of 10.0.5.21. Use nslookup or another comment to determine the actual hostname of the system as provided by DNS.
+
+A: 
+
+---
+
+### Part 2 - Hacking the Shire Staff
+
+Password-guessing tools use wordlists/dictionaries to test combinations of usernames and passwords. Many files are available to download but crawling websites is a useful way to gather words/usernames that may be uniquely associated with a particular organization. 
+
+**cewl**
+The Custom Wordlist Generator(cewl) included in Kali, crawls websites and creates a custom wordlist.  Spend some time reading the man page.  You will need to play with the depth flag to single out a member's biography.  Cewl has some issues and we will work through them as they appear.
+Use cewl to create a custom wordlist for the shire bio pages of Frodo, Pippin, Bilbo and Samwise from http://10.0.5.21/bios. Make sure you crawl the full page as opposed to the shortened version.
+
+In the interest of time, we will be making a small list.  To do so:
+* Pay attention to unique/interesting words
+* Passwords will come from Proper Nouns on the bio pages
+* Create a separate wordlist for each staff member member
+* Create a smaller variant of the original where you've trimmed out words that will not likely be a password. (The, and, is, from….)
+
+**Mangling the Wordlist**
+Making variants of your list of plaintext words is useful.  Cagey users want an easy to remember password but they also want to obfuscate it just a bit to feel secure.
+
+**rsmangler**
+rsmangler is a tool that takes wordlists and "mangles" them by adding, leet speak, numbers, years, mix case, special characters and various other flags.
+
+Read the man page for rsmangler: Note that switches disable certain "mangles"
+Select the 4-5 most unique words for each of the target users (so, create 4 lists total)
+Run rsmangler on each list - in the interest of time
+
+* Password sizes will range from 9-12 characters (use min/max)
+* Ideally, you should have a list under 1,500 entries
+* The linux "wc" command (aka word count) can show you how many lines are in a file
+* Record the command you used
