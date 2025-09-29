@@ -32,9 +32,7 @@ Making variants of your list of plaintext words is useful.  Cagey users want an 
 **rsmangler**
 rsmangler is a tool that takes wordlists and "mangles" them by adding, leet speak, numbers, years, mix case, special characters and various other flags.
 
-Read the man page for rsmangler: Note that switches disable certain "mangles"
-Select the 4-5 most unique words for each of the target users (so, create 4 lists total)
-Run rsmangler on each list - in the interest of time
+Read the man page for rsmangler: Note that switches disable certain "mangles." Select the 4-5 most unique words for each of the target users (so, create 4 lists total). Run rsmangler on each list - in the interest of time.
 
 * Password sizes will range from 9-12 characters (use min/max)
 * Ideally, you should have a list under 1,500 entries
