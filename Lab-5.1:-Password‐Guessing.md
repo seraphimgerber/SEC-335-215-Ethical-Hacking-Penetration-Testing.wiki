@@ -14,18 +14,27 @@ A:
 
 ### Part 2 - Hacking the Shire Staff
 
-Password-guessing tools use wordlists/dictionaries to test combinations of usernames and passwords. Many files are available to download but crawling websites is a useful way to gather words/usernames that may be uniquely associated with a particular organization. 
+_Password-guessing tools use wordlists/dictionaries to test combinations of usernames and passwords. Many files are available to download but crawling websites is a useful way to gather words/usernames that may be uniquely associated with a particular organization. _
 
-**cewl**
+_**cewl**_
 
-The Custom Wordlist Generator(cewl) included in Kali, crawls websites and creates a custom wordlist.  Spend some time reading the man page.  You will need to play with the depth flag to single out a member's biography.  Cewl has some issues and we will work through them as they appear.
-Use cewl to create a custom wordlist for the shire bio pages of Frodo, Pippin, Bilbo and Samwise from http://10.0.5.21/bios. Make sure you crawl the full page as opposed to the shortened version.
+_The Custom Wordlist Generator(cewl) included in Kali, crawls websites and creates a custom wordlist.  Spend some time reading the man page.  You will need to play with the depth flag to single out a member's biography.  Cewl has some issues and we will work through them as they appear._
+_Use cewl to create a custom wordlist for the shire bio pages of Frodo, Pippin, Bilbo and Samwise from http://10.0.5.21/bios. Make sure you crawl the full page as opposed to the shortened version._
 
-In the interest of time, we will be making a small list.  To do so:
-* Pay attention to unique/interesting words
-* Passwords will come from Proper Nouns on the bio pages
-* Create a separate wordlist for each staff member member
-* Create a smaller variant of the original where you've trimmed out words that will not likely be a password. (The, and, is, from….)
+_In the interest of time, we will be making a small list.  To do so:_
+_* Pay attention to unique/interesting words_
+_* Passwords will come from Proper Nouns on the bio pages_
+_* Create a separate wordlist for each staff member member_
+_* Create a smaller variant of the original where you've trimmed out words that will not likely be a password. (The, and, is, from….)_
+
+If we visit http://10.0.5.21/bios/, we can see there are four subpages we will have to input for results. 
+
+<img width="813" height="465" alt="{B0AFB13F-54C6-4CFC-A20E-780D9421E71C}" src="https://github.com/user-attachments/assets/382f03ca-0808-40f9-a6a2-e6d376a39b4c" />
+
+```cewl -http://10.0.5.21/bios/samwise -w samwise_wordlist.txt
+cewl -http://10.0.5.21/bios/frodo -w frodo_wordlist.txt 
+cewl -http://10.0.5.21/bios/pippin -w pippin_wordlist.txt 
+cewl -http://10.0.5.21/bios/bilbo -w bilbo_wordlist.txt ```
 
 **Mangling the Wordlist**
 
