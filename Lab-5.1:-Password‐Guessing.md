@@ -88,5 +88,5 @@ A: We used the -r flag to disable recursion and were able to find extra director
 
 Q: The usernames for our http password protected case will be just the first names for our characters. Such as samwise, pippen, bilbo and frodo. Start with one of the group member's output lists from rsmangler to try and guess passwords on the target server. For at least 3 shire staff, bypass authentication on the protected directory using the tool of your choice. Provide screenshot(s) showing the tool execution and the guessed password. 
 
-A: 
+A: For this, we went back into the individual cewl results and removed everything except for a list of unique names, which took a while to generate. Then, we mangled them and ran the mangled text file through Hydra using *hydra -l [username] -P [mangled_filename.txt] 10.0.5.21 -t 4 ssh*. 
 
