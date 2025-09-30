@@ -73,3 +73,18 @@ rsmangler --min 9 --max 12 --file pippin.txt --output pippin_mangled.txt
 ---
 
 ### Part 3 - Password Guessing
+
+Q: Using what you have during the reconnaissance modules, run a scan to determine any listening tcp services to include the service versions. Provide a screenshot of both your command and results.
+
+A: Used command *sudo nmap -sV -p- 10.0.5.21* to get results.
+
+<img width="523" height="177" alt="{51342087-F041-4CFE-92A3-FBF8FA7DC159}" src="https://github.com/user-attachments/assets/cd747742-73a4-4fa6-a5d9-a42988e74277" />
+
+Q: Let's see if we can get a little more information on your website such as hidden directories. Research the dirb command and run it against the webserver. Turn off recursion. Provide a screenshot of anything secret you've found.
+
+A: We used the -r flag to disable recursion and were able to find extra directories. The admin and index.html are definitely useful.
+
+<img width="294" height="326" alt="{B16CE37D-179C-41C1-BBB2-BFBCD52AED04}" src="https://github.com/user-attachments/assets/5d9336b8-8ded-46d7-9057-3a3c69ce7068" />
+
+
+
