@@ -31,14 +31,20 @@ If we visit http://10.0.5.21/bios/, we can see there are four subpages we will h
 
 <img width="813" height="465" alt="{B0AFB13F-54C6-4CFC-A20E-780D9421E71C}" src="https://github.com/user-attachments/assets/382f03ca-0808-40f9-a6a2-e6d376a39b4c" />
 
-```cewl -http://10.0.5.21/bios/samwise -w samwise_wordlist.txt
+So, for individual results we can do:
+
+```
+cewl -http://10.0.5.21/bios/samwise -w samwise_wordlist.txt
 cewl -http://10.0.5.21/bios/frodo -w frodo_wordlist.txt 
 cewl -http://10.0.5.21/bios/pippin -w pippin_wordlist.txt 
-cewl -http://10.0.5.21/bios/bilbo -w bilbo_wordlist.txt ```
+cewl -http://10.0.5.21/bios/bilbo -w bilbo_wordlist.txt 
+```
 
-or
+or to spider all subsites:
 
-```cewl -d 1 http://10.0.5.21/bios -w bios_wordlist.txt```
+```
+cewl -d 1 http://10.0.5.21/bios -w bios_wordlist.txt
+```
 
 **Mangling the Wordlist**
 
@@ -55,4 +61,10 @@ Read the man page for rsmangler: Note that switches disable certain "mangles." S
 * The linux "wc" command (aka word count) can show you how many lines are in a file
 * Record the command you used
 
-```rsmangler --min 9 --max 12 --file frodo.txt --output frodo_mangled.txt
+```
+rsmangler --min 9 --max 12 --file frodo.txt --output frodo_mangled.txt
+rsmangler --min 9 --max 12 --file samwise.txt --output samwise_mangled.txt
+rsmangler --min 9 --max 12 --file bilbo.txt --output bilbo_mangled.txt
+rsmangler --min 9 --max 12 --file pippin.txt --output pippin_mangled.txt
+```
+
