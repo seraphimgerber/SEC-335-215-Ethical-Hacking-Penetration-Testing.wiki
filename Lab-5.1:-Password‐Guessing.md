@@ -14,7 +14,7 @@ A:
 
 ### Part 2 - Hacking the Shire Staff
 
-_Password-guessing tools use wordlists/dictionaries to test combinations of usernames and passwords. Many files are available to download but crawling websites is a useful way to gather words/usernames that may be uniquely associated with a particular organization. _
+_Password-guessing tools use wordlists/dictionaries to test combinations of usernames and passwords. Many files are available to download but crawling websites is a useful way to gather words/usernames that may be uniquely associated with a particular organization._
 
 _**cewl**_
 
@@ -36,6 +36,10 @@ cewl -http://10.0.5.21/bios/frodo -w frodo_wordlist.txt
 cewl -http://10.0.5.21/bios/pippin -w pippin_wordlist.txt 
 cewl -http://10.0.5.21/bios/bilbo -w bilbo_wordlist.txt ```
 
+or
+
+```cewl -d 1 http://10.0.5.21/bios -w bios_wordlist.txt```
+
 **Mangling the Wordlist**
 
 Making variants of your list of plaintext words is useful.  Cagey users want an easy to remember password but they also want to obfuscate it just a bit to feel secure.
@@ -50,3 +54,5 @@ Read the man page for rsmangler: Note that switches disable certain "mangles." S
 * Ideally, you should have a list under 1,500 entries
 * The linux "wc" command (aka word count) can show you how many lines are in a file
 * Record the command you used
+
+```rsmangler --min 9 --max 12 --file frodo.txt --output frodo_mangled.txt
