@@ -82,9 +82,11 @@ A: Used command *sudo nmap -sV -p- 10.0.5.21* to get results.
 
 Q: Let's see if we can get a little more information on your website such as hidden directories. Research the dirb command and run it against the webserver. Turn off recursion. Provide a screenshot of anything secret you've found.
 
-A: We used the -r flag to disable recursion and were able to find extra directories. The admin and index.html are definitely useful.
+A: We used the -r flag to disable recursion and were able to find extra directories.
 
 <img width="294" height="326" alt="{B16CE37D-179C-41C1-BBB2-BFBCD52AED04}" src="https://github.com/user-attachments/assets/5d9336b8-8ded-46d7-9057-3a3c69ce7068" />
 
+Q: The usernames for our http password protected case will be just the first names for our characters. Such as samwise, pippen, bilbo and frodo. Start with one of the group member's output lists from rsmangler to try and guess passwords on the target server. For at least 3 shire staff, bypass authentication on the protected directory using the tool of your choice. Provide screenshot(s) showing the tool execution and the guessed password. 
 
+A: 
 
