@@ -46,20 +46,22 @@ or to spider all subsites:
 cewl -d 1 http://10.0.5.21/bios -w bios_wordlist.txt
 ```
 
-**Mangling the Wordlist**
+_**Mangling the Wordlist**_
 
-Making variants of your list of plaintext words is useful.  Cagey users want an easy to remember password but they also want to obfuscate it just a bit to feel secure.
+_Making variants of your list of plaintext words is useful.  Cagey users want an easy to remember password but they also want to obfuscate it just a bit to feel secure._
 
-**rsmangler**
+_**rsmangler**_
 
-rsmangler is a tool that takes wordlists and "mangles" them by adding, leet speak, numbers, years, mix case, special characters and various other flags.
+_rsmangler is a tool that takes wordlists and "mangles" them by adding, leet speak, numbers, years, mix case, special characters and various other flags._
 
-Read the man page for rsmangler: Note that switches disable certain "mangles." Select the 4-5 most unique words for each of the target users (so, create 4 lists total). Run rsmangler on each list - in the interest of time.
+_Read the man page for rsmangler: Note that switches disable certain "mangles." Select the 4-5 most unique words for each of the target users (so, create 4 lists total). Run rsmangler on each list - in the interest of time._
 
-* Password sizes will range from 9-12 characters (use min/max)
-* Ideally, you should have a list under 1,500 entries
-* The linux "wc" command (aka word count) can show you how many lines are in a file
-* Record the command you used
+_* Password sizes will range from 9-12 characters (use min/max)_
+_* Ideally, you should have a list under 1,500 entries_
+_* The linux "wc" command (aka word count) can show you how many lines are in a file_
+_* Record the command you used_
+
+Command used with rsmangler:
 
 ```
 rsmangler --min 9 --max 12 --file frodo.txt --output frodo_mangled.txt
@@ -68,3 +70,6 @@ rsmangler --min 9 --max 12 --file bilbo.txt --output bilbo_mangled.txt
 rsmangler --min 9 --max 12 --file pippin.txt --output pippin_mangled.txt
 ```
 
+---
+
+### Part 3 - Password Guessing
