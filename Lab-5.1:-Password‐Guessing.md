@@ -91,6 +91,10 @@ Q: The usernames for our http password protected case will be just the first nam
 
 A: For this, we went back into the individual cewl results and removed everything except for a list of unique names, which took a while to generate. Then, we mangled them using the rsmangler command we used earlier and ran the mangled text file through Hydra using *hydra -l [username] -P [mangled_filename.txt] 10.0.5.21 http-get /admin*.
 
+Q: Brute-forcing web logins can be much faster than some other services. SSH, for example, will often tear-down sessions after 3 failed logins which can slow down password guessing attacks. The target server also has SSH login accounts for the same staff members though their names are formatted first.lastname. (pippin is a nickname (not a first name) and wouldn't be used) .
+
+A: For this one, I got tired of going through the individual wordlists, so we combined them through *sort -u bilbo_wordlist.txt frodo_wordlist.txt pippin_wordlist.txt samwise_wordlist.txt > combined_wordlist.txt*. Then we got rid of all unlikely words before mangling it again. We also made a username list to run through all of them. We used our mangled file to run through Hydra using *hydra -L [username_list.txt] -P [mangled_filename.txt] 10.0.5.21 -t 4 ssh*
+
 ### Passwords
 
 <details>
