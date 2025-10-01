@@ -98,8 +98,12 @@ A: For this, we went back into the individual cewl results and removed everythin
 <details>
   <summary>This contains the cracked passwords for the four shire accounts. Read at your own risk!</summary>
   
-|-|-|-|-|
+|-|-|
 | Username | Password |
+| bilbo | |
+| frodo | |
+| pippin | |
+| samwise | |
   
 </details>
 
