@@ -89,21 +89,19 @@ A: We used the -r flag to disable recursion and were able to find extra director
 
 Q: The usernames for our http password protected case will be just the first names for our characters. Such as samwise, pippin, bilbo and frodo. Start with one of the group member's output lists from rsmangler to try and guess passwords on the target server. For at least 3 shire staff, bypass authentication on the protected directory using the tool of your choice. Provide screenshot(s) showing the tool execution and the guessed password. 
 
-A: For this, we went back into the individual cewl results and removed everything except for a list of unique names, which took a while to generate. Then, we mangled them using the rsmangler command we used earlier and ran the mangled text file through Hydra using *hydra -l [username] -P [mangled_filename.txt] 10.0.5.21 -t 4 ssh*. 
-
-<img width="999" height="137" alt="image" src="https://github.com/user-attachments/assets/d0eeb817-9925-4af4-a11f-12c44a3866e6" />
+A: For this, we went back into the individual cewl results and removed everything except for a list of unique names, which took a while to generate. Then, we mangled them using the rsmangler command we used earlier and ran the mangled text file through Hydra using *hydra -l [username] -P [mangled_filename.txt] 10.0.5.21 http-get /admin*.
 
 ### Passwords
 
 <details>
   <summary>This contains the cracked passwords for the four shire accounts. Read at your own risk!</summary>
   
-| Username | Password |
-|-|-|
-| bilbo | |
-| frodo | |
-| pippin | |
-| samwise | |
+| Username | Password | Service |
+|-|-|- |
+| bilbo | Rivendell107 | http |
+| frodo | | http |
+| pippin | | http |
+| samwise | | http |
   
 </details>
 
