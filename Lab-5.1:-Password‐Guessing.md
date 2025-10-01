@@ -89,16 +89,16 @@ A: We used the -r flag to disable recursion and were able to find extra director
 
 Q: The usernames for our http password protected case will be just the first names for our characters. Such as samwise, pippin, bilbo and frodo. Start with one of the group member's output lists from rsmangler to try and guess passwords on the target server. For at least 3 shire staff, bypass authentication on the protected directory using the tool of your choice. Provide screenshot(s) showing the tool execution and the guessed password. 
 
-A: For this, we went back into the individual cewl results and removed everything except for a list of unique names, which took a while to generate. Then, we mangled them using the rsmangler command we used earlier and ran the mangled text file through Hydra using *hydra -l [username] -P [mangled_filename.txt] 10.0.5.21 http-get /admin*.
+A: For this, I got tired of going through individual wordlists, so I combined them through *sort -u bilbo_wordlist.txt frodo_wordlist.txt pippin_wordlist.txt samwise_wordlist.txt > combined_wordlist.txt*. Then I used *grep '^[A-Z]' combined_wordlist.txt > combined_wordlist1.txt* to get rid of words without a capital letter at the start. Then I went in and manually removed ones that aren't names. I tried to mangle this file but it was far too big, and the process would take forever only to be terminated since our boxes have limited space (3GB memory). To get around this, I split the list into 8 parts using *split -n 8 combined_wordlist1.txt part_*. I also made a username list to make this easier. Then, one by one, I mangled all 8 parts and ran them through Hydra using *hydra -L [username_list.txt] -P [mangled_part.txt] 10.0.5.21 http-get /admin*. I had to delete each mangled part afterwards so I could have enough space for the next one.
 
 Q: Brute-forcing web logins can be much faster than some other services. SSH, for example, will often tear-down sessions after 3 failed logins which can slow down password guessing attacks. The target server also has SSH login accounts for the same staff members though their names are formatted first.lastname. (pippin is a nickname (not a first name) and wouldn't be used).
 
-A: For this one, I got tired of going through the individual wordlists, so we combined them through *sort -u bilbo_wordlist.txt frodo_wordlist.txt pippin_wordlist.txt samwise_wordlist.txt > combined_wordlist.txt*. Then we got rid of all unlikely words. Since the combined list was too long to be mangled and OOM killer would terminate the process, we split the list into 4 parts using *split -n 6 combined_wordlist.txt part_* before mangling the individual part files. We also made a username list to run through all of the usernames. We ran these through Hydra using *hydra -L [username_list.txt] -P [mangled_filename.txt] 10.0.5.21 -t 4 ssh*
+A: See above. We ran our mangled parts through Hydra using *hydra -L [username_list.txt] -P [mangled_part.txt] 10.0.5.21 -t 4 ssh*
 
 ### Passwords
 
 <details>
-  <summary>This contains the cracked passwords for the four shire accounts. Read at your own risk!</summary>
+  <summary>This contains the cracked passwords. Read at your own risk!</summary>
   
 | Username | Password | Service |
 |-|-|- |
