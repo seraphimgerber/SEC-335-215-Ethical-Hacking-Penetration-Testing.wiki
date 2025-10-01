@@ -105,13 +105,13 @@ A: See above. We ran our mangled parts through Hydra using *hydra -L [username_l
 | Username | Password | Service |
 |-|-|- |
 | bilbo | Rivendell107 | http |
-| bilbo.baggins | | ssh |
+| bilbo.baggins | Frodo2013 | ssh |
 | frodo | 1Brandywine | http |
-| frodo.baggins | | ssh |
+| frodo.baggins | Strider2020 | ssh |
 | pippin | adminPippin | http |
-| peregrin.took | | ssh |
+| peregrin.took | 28Peregrin | ssh |
 | samwise | RosieRosie | http |
-| samwise.gamgee | | ssh | 
+| samwise.gamgee | Mallorn79 | ssh | 
   
 </details>
 
