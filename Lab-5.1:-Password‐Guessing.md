@@ -8,7 +8,8 @@ Last week, during an exploit demonstration, we performed a hydra attack against 
 
 Q: Remember, that trick of using a specific DNS server (the one on shire), to lookup a hostname or reverse lookup an IP address? The host we are interested in has the IP of 10.0.5.21. Use nslookup or another comment to determine the actual hostname of the system as provided by DNS.
 
-A: 
+A: We used *nslookup 10.0.5.21 10.0.5.22* to get the hostname from the shire DNS server
+<img width="315" height="50" alt="image" src="https://github.com/user-attachments/assets/acab9c4f-067b-40ee-9bc2-f14b75ef1e91" />
 
 ---
 
