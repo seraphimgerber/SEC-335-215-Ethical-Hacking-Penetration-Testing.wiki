@@ -93,7 +93,7 @@ A: For this, we went back into the individual cewl results and removed everythin
 
 Q: Brute-forcing web logins can be much faster than some other services. SSH, for example, will often tear-down sessions after 3 failed logins which can slow down password guessing attacks. The target server also has SSH login accounts for the same staff members though their names are formatted first.lastname. (pippin is a nickname (not a first name) and wouldn't be used).
 
-A: For this one, I got tired of going through the individual wordlists, so we combined them through *sort -u bilbo_wordlist.txt frodo_wordlist.txt pippin_wordlist.txt samwise_wordlist.txt > combined_wordlist.txt*. Then we got rid of all unlikely words. Since the combined list was too long to be mangled and OOM killer would terminate the process, we split the list into 4 parts using *split -l 22 combined_wordlist.txt part_* before mangling the individual part files. We also made a username list to run through all of the usernames. We ran these through Hydra using *hydra -L [username_list.txt] -P [mangled_filename.txt] 10.0.5.21 -t 4 ssh*
+A: For this one, I got tired of going through the individual wordlists, so we combined them through *sort -u bilbo_wordlist.txt frodo_wordlist.txt pippin_wordlist.txt samwise_wordlist.txt > combined_wordlist.txt*. Then we got rid of all unlikely words. Since the combined list was too long to be mangled and OOM killer would terminate the process, we split the list into 4 parts using *split -n 6 combined_wordlist.txt part_* before mangling the individual part files. We also made a username list to run through all of the usernames. We ran these through Hydra using *hydra -L [username_list.txt] -P [mangled_filename.txt] 10.0.5.21 -t 4 ssh*
 
 ### Passwords
 
