@@ -37,5 +37,5 @@ Q: Figure out how to use the unshadow utility to create a file usable by John th
 A: Since I SSHed the full files, I used the *tail -n 3* command and redirected the results into two new files, password.txt and shadow.txt. Then I used command *unshadow password.txt shadow.txt > unshadowed.txt* to get unshadowed files. 
 <img width="977" height="151" alt="image" src="https://github.com/user-attachments/assets/0e96f9f3-5589-4798-9415-7dd311a03f4a" />
 
-Next, I ran the default John the Ripper command, *john unshadowed.txt*.
+Next, I ran the John the Ripper command, *john --format=sha512crypt unshadowed.txt*.
 
