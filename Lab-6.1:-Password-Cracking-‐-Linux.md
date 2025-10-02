@@ -17,4 +17,15 @@ Q: Dump the last 3 entries in /etc/passwd file to the terminal using tail. As ro
 A: On Pippin's account (peregrin.took), we escalated our privilege using *sudo -i*, then we ran the commands *tail -n 3 /etc/passwd* and *tail -n 3 /etc/shadow* to get the last 3 entries of each directory.
 <img width="944" height="138" alt="image" src="https://github.com/user-attachments/assets/674f28a2-f648-4da6-b513-a3d000ecdde6" />
 
+Q: Research what hashing algorithm is being used on this server, one of the fields in /etc/shadow points to the format. Explain this.
+
+A: The results of shadow show us that it is encrypted with SHA-512, since it starts with $6$. Rounds=1000 also specifies that the hashing algorithm was executed 1000 times.
+
+Q: Copy the two excerpts to a week6 directory on kali and name them etc_passwd.txt and etc_shadow.txt respectively. Examine user Galadriel's shadow entry. What is the salt? What is the hashed salt+password? Provide a screenshot that shows each explicitly labeled. Note, you may see a different format between password hashes. Some explicitly indicate the number of "rounds."
+
+A: We exited the SSH section, switched to our EthHack directory, performed a quick *git pull*, then made a new week6 directory. Then, we used command *sudo scp peregrin.took@10.0.5.21:/etc/passwd ./etc_passwd.txt*.
+<img width="494" height="40" alt="image" src="https://github.com/user-attachments/assets/ed8737e2-e9c8-4bac-91a1-ba98c6d4eb0e" />
+
+For the shadow file, we had to SSH back in and scp the file from a privileged user. Then, I *mv*ed the file to my EthHack directory.
+<img width="972" height="50" alt="image" src="https://github.com/user-attachments/assets/d034c24d-1a78-4cd7-b523-ab9c0e57e8b1" />
 
