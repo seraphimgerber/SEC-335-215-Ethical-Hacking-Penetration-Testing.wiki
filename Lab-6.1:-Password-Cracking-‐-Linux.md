@@ -1,6 +1,6 @@
 ## Lab 6.1 - Password Cracking - Linux
 
-We've exhausted our password guessing tricks and now we need to see what we can do to derive passwords from hashes that we have recovered from an exploited system.  There are several tools we can use.  This lab will continue our adventures against bios.shire.local (10.0.5.21).
+We've exhausted our password guessing tricks and now we need to see what we can do to derive passwords from hashes that we have recovered from an exploited system. There are several tools we can use. This lab will continue our adventures against bios.shire.local (10.0.5.21).
 
 ---
 
@@ -29,3 +29,9 @@ A: We exited the SSH section, switched to our EthHack directory, performed a qui
 For the shadow file, we had to SSH back in and scp the file from a privileged user. Then, I *mv*ed the file to my EthHack directory.
 <img width="972" height="50" alt="image" src="https://github.com/user-attachments/assets/d034c24d-1a78-4cd7-b523-ab9c0e57e8b1" />
 
+Then, we created an image dissecting each section of the entry for user "galadriel."
+<img width="918" height="375" alt="image" src="https://github.com/user-attachments/assets/b17d102b-4b2d-48d2-beb2-0d1c721bec93" />
+
+Q: Figure out how to use the unshadow utility to create a file usable by John the Ripper(JtR) and then crack the unshadowed files hashes using JtR. Provide a screenshot showing your results. 
+
+A: 
