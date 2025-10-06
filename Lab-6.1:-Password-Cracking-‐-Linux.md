@@ -4,8 +4,6 @@ We've exhausted our password guessing tricks and now we need to see what we can 
 
 ---
 
-### Part 1 - 
-
 Q: One of the password guessing victims from last week has a bit more privilege on bios.shire.local than the other users. If you've not cracked that user, do so (you may ask a neighbor what wordlist they used). Leverage that account to become root on 10.0.5.21. When you login as a user, it is a good idea to see what groups they are in. Please don't perform any destructive actions on bios or change any passwords.
 
 A: We SSH'd into all 4 accounts that we cracked and used command *id* to see their privileges. Turns out Pippin has more privilege.
@@ -37,5 +35,5 @@ Q: Figure out how to use the unshadow utility to create a file usable by John th
 A: Since I SSHed the full files, I used the *tail -n 3* command and redirected the results into two new files, password.txt and shadow.txt. Then I used command *unshadow password.txt shadow.txt > unshadowed.txt* to get unshadowed files. 
 <img width="977" height="151" alt="image" src="https://github.com/user-attachments/assets/0e96f9f3-5589-4798-9415-7dd311a03f4a" />
 
-Next, I ran the John the Ripper command, *john --format=sha512crypt unshadowed.txt*.
+Next, I ran the John the Ripper command, *john --format=sha512crypt unshadowed.txt*. I left this running for three days while I procrastinated doing my work and got no results. So next, I tried to run it against the rockyou.txt file using *john --wordlist=rockyou.txt unshadowed.txt*.
 
