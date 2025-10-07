@@ -37,3 +37,17 @@ A: Since I SSHed the full files, I used the *tail -n 3* command and redirected t
 
 Next, I ran the John the Ripper command, *john --format=sha512crypt unshadowed.txt*. I left this running for three days while I procrastinated doing my work and got no results. So next, I tried to run it against the rockyou.txt file using *john --wordlist=rockyou.txt unshadowed.txt*.
 
+<img width="630" height="155" alt="image" src="https://github.com/user-attachments/assets/a1b1f7db-92ce-4896-bb35-dcdec56d1de7" />
+
+Only took an hour, and we have our three passwords. 
+
+Q: Let's see if you can reverse engineer the shadow file using python. The grayed out area has the plaintext password for gandalf. In the clear text part, you can see the rounds and the salt. Provide a screenshot similar to the one below. Use Boromir or Galadriel's shadow entry.
+
+A: Using the given syntax, we were able to fill in galadriel's password, round number, and salt to repeat the original hash we stole.
+
+<img width="936" height="123" alt="image" src="https://github.com/user-attachments/assets/e8275bd3-11fa-47a6-a96b-8c514f108751" />
+
+Q:
+
+A: 
+
