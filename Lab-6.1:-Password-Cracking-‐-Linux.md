@@ -47,7 +47,7 @@ A: Using the given syntax, we were able to fill in galadriel's password, round n
 
 <img width="936" height="123" alt="image" src="https://github.com/user-attachments/assets/e8275bd3-11fa-47a6-a96b-8c514f108751" />
 
-Q:
+Q: Hashcat as a tool is arguably better than JtR. Cracked hashes will show up in cracked.txt. The -m indicates the method or algorithm that produced the hash. Run hashcat -h, grepping for 1800 and you will see how that works. You will be using hashcat against other types of credentials in future. Crack at least one of the hashes using hashcat and show the result.
 
 A: 
 
