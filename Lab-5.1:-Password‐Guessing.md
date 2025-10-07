@@ -97,6 +97,8 @@ Q: Brute-forcing web logins can be much faster than some other services. SSH, fo
 
 A: See above. We ran our mangled parts through Hydra using *hydra -L [username_list.txt] -P [mangled_part.txt] 10.0.5.21 -t 4 ssh*
 
+---
+
 ### Passwords
 
 <details>
