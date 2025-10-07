@@ -51,3 +51,17 @@ Q: Hashcat as a tool is arguably better than JtR. Cracked hashes will show up in
 
 A: Using the command *hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt rockyou.txt* we got 
 
+---
+
+### Passwords
+
+<details>
+  <summary>This contains the cracked passwords. Read at your own risk!</summary>
+  
+| Username | Password | Service |
+|-|-|- |
+| gandalf.grey | gandalfrockyou | ssh |
+| galadriel | galadrielarwen111 | ssh |
+| boromir | BoRomir2000Z | ssh |
+  
+</details>
