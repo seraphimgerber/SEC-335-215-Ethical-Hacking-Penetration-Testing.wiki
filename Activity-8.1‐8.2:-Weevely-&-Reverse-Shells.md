@@ -4,9 +4,13 @@ Webshells like simple-backdoor.php are effective but are not terribly stealthy. 
 
 ---
 
+Q: Target pippin with a traditional webshell (one without encryption or obfuscation). Capture a dump of /etc/passwd using Wireshark on your interface. Provide a screenshot that shows the relevant tcp stream similar to the one below.  Create a capture filter on port 80 when you do so.
+
+A: 
+
 Q:
 
-A:
+A: I had to update weevely using the [given source](https://medium.com/@hackmyth24/fixing-weevely-on-kali-linux-python-3-13-complete-guide-d3c76ddd476d). 
 
 
 ## Class Activity 8.2 - Reverse Shells 
