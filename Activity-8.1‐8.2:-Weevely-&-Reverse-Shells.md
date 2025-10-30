@@ -6,9 +6,9 @@ Webshells like simple-backdoor.php are effective but are not terribly stealthy. 
 
 Q: Target pippin with a traditional webshell (one without encryption or obfuscation). Capture a dump of /etc/passwd using Wireshark on your interface. Provide a screenshot that shows the relevant tcp stream similar to the one below.  Create a capture filter on port 80 when you do so.
 
-A: 
+A: First, I opened Wireshark and started running a capture. Next, I ran *curl http://10.0.5.25/upload/webshellv2.php?cmd=cat?/etc/passwd* to get the contents. I added *tcp.port == 80* at the top to filter and then right-clicked the packet > Follow > TCP Stream for the results.
 
-Q:
+Q: Investigate weevely (a tool in kali). Create a php agent that is uniquely named, upload the agent to pippin and carry on a session similar to the one shown in the screenshot.  Provide a screenshot of your session.
 
 A: I had to update weevely using the [given source](https://medium.com/@hackmyth24/fixing-weevely-on-kali-linux-python-3-13-complete-guide-d3c76ddd476d). 
 
