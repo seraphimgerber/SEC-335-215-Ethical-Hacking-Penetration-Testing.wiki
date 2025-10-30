@@ -10,7 +10,7 @@ A: First, I opened Wireshark and started running a capture. Next, I ran *curl ht
 
 Q: Investigate weevely (a tool in kali). Create a php agent that is uniquely named, upload the agent to pippin and carry on a session similar to the one shown in the screenshot.  Provide a screenshot of your session.
 
-A: I had to update weevely using the [given source](https://medium.com/@hackmyth24/fixing-weevely-on-kali-linux-python-3-13-complete-guide-d3c76ddd476d). 
+A: I had to update weevely using the [given source](https://medium.com/@hackmyth24/fixing-weevely-on-kali-linux-python-3-13-complete-guide-d3c76ddd476d). I then used *weevely-fixed generate [password] [name].php* to generate an agent then uploaded it to Pippin using the FTP method from the last assignment.
 
 
 ## Class Activity 8.2 - Reverse Shells 
