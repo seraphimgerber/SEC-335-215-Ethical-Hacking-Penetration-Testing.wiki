@@ -4,6 +4,10 @@ Metasploit is a sophisticated tool. It can greatly enhance the efficiency of a p
 
 ---
 
+### Revisiting Cupcake
+
+In the following file: Metasploit Framework demonstration-1, there is an illustration of the process of using the Metasploit Framework to achieve a foot hold on cupcake and escalating the privileges to root/Administrator. If you've had experience with Metasploit in the past, feel free to exploit cupcake without use of the documentation. 
+
 Q:
 
 A:
