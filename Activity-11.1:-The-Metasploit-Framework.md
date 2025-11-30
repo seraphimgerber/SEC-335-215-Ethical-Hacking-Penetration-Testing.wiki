@@ -40,6 +40,27 @@ In the following file: Metasploit Framework demonstration-1, there is an illustr
 
 <img width="644" height="76" alt="image" src="https://github.com/user-attachments/assets/e750256a-f413-47a5-befa-1f7a1aa5df1c" />
 
+8. Entering shell and making it more interactive
+
+<img width="357" height="184" alt="image" src="https://github.com/user-attachments/assets/940b1ff3-9777-42ac-b4d5-93c646cf97e3" />
+
+9. Gathering more information
+
+<img width="670" height="86" alt="image" src="https://github.com/user-attachments/assets/5ffb1a21-c4f7-472b-8868-809321bf0f42" />
+
+<img width="576" height="487" alt="image" src="https://github.com/user-attachments/assets/ea163785-16d7-4997-bcd7-bc276a0b469f" />
+
+10. Delivering the files to escalate
+
+<img width="707" height="134" alt="image" src="https://github.com/user-attachments/assets/3de457e3-950b-45f0-ba3d-f53d472b2a5d" />
+
+<img width="244" height="220" alt="image" src="https://github.com/user-attachments/assets/d66bb3d2-f168-4c19-8b42-b056c60b746d" />
+
+11. Execute and run
+
+<img width="285" height="70" alt="image" src="https://github.com/user-attachments/assets/cddad24a-4560-4e2d-8408-a0bfed45422c" />
+
+<img width="213" height="119" alt="image" src="https://github.com/user-attachments/assets/1f65f5d0-88b3-43d2-92b9-17e643094e05" />
 
 ---
 
