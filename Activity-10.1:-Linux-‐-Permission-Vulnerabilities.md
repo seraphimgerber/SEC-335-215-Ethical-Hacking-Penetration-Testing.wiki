@@ -19,3 +19,8 @@ A: First, I SSH'ed in using *ssh seraphim.gerber@10.0.17.200* and I used my cybe
 Q: Consider the following screenshot. This user created a file under /etc/ that is world writable. Were this file to be of any security relevance, this could be a problem. Create such a file, and figure out how to find it. Show your command.
 
 A: I changed the syntax of the previous command to only search the /etc direcrory and only look for the perm type that we added, which resulted in the command *find /etc -type f -perm -o+w 2>/dev/null*.
+
+Q: A world writable file has been hidden on rocky. Please hunt it down. Provide a screenshot that shows the command and file found. It will start with an 's'. (note, the sys and proc directories will give you a lot of false positives)
+
+A: I SSH'ed back in and ran my previous command, adding a grep to avoid the false positives, which gave me *find /etc -type f -perm -o+w 2>/dev/null | grep '^/.*s'*. I believe the target file is the /usr/share/games/solitaire file.
+<img width="254" height="35" alt="image" src="https://github.com/user-attachments/assets/5c1f80d2-6ebe-4f77-be27-61e0a06138ea" />
