@@ -64,4 +64,10 @@ In the following file: Metasploit Framework demonstration-1, there is an illustr
 
 ---
 
+### Revisiting Cupcake
+
+Gain a foothold on Nancurinir using Metasploit. Provide a series of screenshots that document your interactions with the target via your Metasploit session(s). Alternatively you can use Metasploit on a home target such as metasploitable or hackthebox target for this second target.  
+
+---
+
 ### Assignment Reflections
