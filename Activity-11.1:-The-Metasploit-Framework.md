@@ -84,23 +84,33 @@ Gain a foothold on Nancurinir using Metasploit. Provide a series of screenshots 
 
 <img width="875" height="187" alt="image" src="https://github.com/user-attachments/assets/d465ce9d-e1f4-4f54-ad29-8452f518da97" />
 
-5. Research what we have discovered so far
+5. Search under Metasploit modules
 
-<img width="554" height="483" alt="image" src="https://github.com/user-attachments/assets/d9e234d7-48ba-4145-8cf7-6520b1beeb30" />
+<img width="625" height="136" alt="image" src="https://github.com/user-attachments/assets/f6652acd-f778-473c-a6a8-e7a49a37c408" />
 
-6. Search under Metasploit modules
-
-<img width="623" height="56" alt="image" src="https://github.com/user-attachments/assets/b334603e-0e9a-4188-8058-8c19852e5fef" />
-
-7. Starting metasploit and using chosen exploit
+6. Starting metasploit and using chosen exploit
 
 <img width="390" height="66" alt="image" src="https://github.com/user-attachments/assets/ebb70a5d-4d63-408b-bc9e-256abafcdbdc" />
 
-<img width="479" height="52" alt="image" src="https://github.com/user-attachments/assets/1f3be0bc-f344-479f-b76a-9990d9342818" />
+<img width="449" height="54" alt="image" src="https://github.com/user-attachments/assets/3334a78f-ea86-418f-932d-5b6320d46345" />
 
-8. Selecting options
+7. Selecting options
 
-<img width="923" height="441" alt="image" src="https://github.com/user-attachments/assets/8fb5bd77-dc91-4c07-bc46-8304e0dc5c28" />
+<img width="941" height="427" alt="image" src="https://github.com/user-attachments/assets/f14b1767-da2f-404e-b3ea-cca7659743ec" />
+
+<img width="462" height="137" alt="image" src="https://github.com/user-attachments/assets/1d2500c2-e6c1-4380-9a6f-e7876ee5590c" />
+
+8. Start exploit and shell
+
+<img width="645" height="103" alt="image" src="https://github.com/user-attachments/assets/01c12b8f-8e39-4f90-a99f-d1aff9d24cac" />
+
+<img width="196" height="57" alt="image" src="https://github.com/user-attachments/assets/cd195686-4528-4c46-a6f8-4854d1d33faa" />
+
+<img width="175" height="43" alt="image" src="https://github.com/user-attachments/assets/c52e9f51-bc86-4a49-b015-6bca31d4dae5" />
+
+9. Look up info for exploits
+
+<img width="730" height="50" alt="image" src="https://github.com/user-attachments/assets/548cd8f0-065a-4262-93f3-491ed39a8374" />
 
 
 
