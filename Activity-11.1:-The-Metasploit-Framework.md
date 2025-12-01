@@ -108,11 +108,8 @@ Gain a foothold on Nancurinir using Metasploit. Provide a series of screenshots 
 
 <img width="175" height="43" alt="image" src="https://github.com/user-attachments/assets/c52e9f51-bc86-4a49-b015-6bca31d4dae5" />
 
-
-
-
-
-
 ---
 
 ### Assignment Reflections
+
+Compared to the manual hand-crafted exploits we have done, using Metasploit to get a foothold was a lot simpler and faster. It's like learning to do math equations manually before just using a calculator for everything. The only difficulty with Metasploit is trying to find a matching exploit, then deciding whether or not you want to put in effort to understand what you're doing or if you're just going to blindly use it. I'm also not sure I completed the second part right. I tried to do privilege escalation using the Dirty Pipe exploit since it matched the Linux kernel version but it didn't work, then I saw the assignment only asks for a foothold using Metasploit, which I did.
