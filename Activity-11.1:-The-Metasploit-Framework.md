@@ -68,6 +68,19 @@ In the following file: Metasploit Framework demonstration-1, there is an illustr
 
 Gain a foothold on Nancurinir using Metasploit. Provide a series of screenshots that document your interactions with the target via your Metasploit session(s). Alternatively you can use Metasploit on a home target such as metasploitable or hackthebox target for this second target.  
 
+1. Ping target
+
+<img width="382" height="87" alt="image" src="https://github.com/user-attachments/assets/89447d6d-fcd4-4755-838d-1bf9ec8fc434" />
+
+2. Quick nmap scan for open ports
+
+<img width="639" height="305" alt="image" src="https://github.com/user-attachments/assets/990b7fbe-1318-40e6-b9a4-31713325cfc6" />
+
+3. Detailed nmap scan on open port
+
+<img width="618" height="175" alt="image" src="https://github.com/user-attachments/assets/c7918381-94fa-4f6b-8a2e-fad5839df98b" />
+
+
 ---
 
 ### Assignment Reflections
