@@ -100,6 +100,9 @@ Gain a foothold on Nancurinir using Metasploit. Provide a series of screenshots 
 
 8. Selecting options
 
+<img width="923" height="441" alt="image" src="https://github.com/user-attachments/assets/8fb5bd77-dc91-4c07-bc46-8304e0dc5c28" />
+
+
 
 ---
 
