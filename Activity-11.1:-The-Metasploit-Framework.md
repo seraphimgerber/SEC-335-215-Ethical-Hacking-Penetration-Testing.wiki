@@ -112,6 +112,20 @@ Gain a foothold on Nancurinir using Metasploit. Provide a series of screenshots 
 
 <img width="730" height="50" alt="image" src="https://github.com/user-attachments/assets/548cd8f0-065a-4262-93f3-491ed39a8374" />
 
+<img width="998" height="247" alt="image" src="https://github.com/user-attachments/assets/6c07de34-2726-4be7-82f4-86176842b516" />
+
+11. Compile then upload files, make executable
+
+<img width="381" height="79" alt="image" src="https://github.com/user-attachments/assets/3d81cfea-da72-443b-a3ea-036091581434" />
+
+<img width="577" height="84" alt="image" src="https://github.com/user-attachments/assets/7db6e57a-65a5-4c02-a80c-1dfcb50c2cd2" />
+
+<img width="171" height="79" alt="image" src="https://github.com/user-attachments/assets/7b55f7d6-e614-411d-8123-bad8f6ef1607" />
+
+12. Run exploit
+
+<img width="541" height="242" alt="image" src="https://github.com/user-attachments/assets/e785c1eb-7608-41aa-a4d3-912c1a28169f" />
+
 
 
 ---
