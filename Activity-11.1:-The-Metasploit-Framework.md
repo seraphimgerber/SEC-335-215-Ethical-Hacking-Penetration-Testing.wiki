@@ -24,11 +24,11 @@ In the following file: Metasploit Framework demonstration-1, there is an illustr
 
 <img width="500" height="158" alt="image" src="https://github.com/user-attachments/assets/f1802a16-7364-43d3-bd56-4883ee1547a0" />
 
-5. Investigate discoveries using metasploit framework modules
+5. Investigate discoveries using Metasploit framework modules
 
 <img width="600" height="70" alt="image" src="https://github.com/user-attachments/assets/0ddf7afa-d836-4151-99b2-00def048bc34" />
 
-6. Start metasploit and use chosen exploit 
+6. Start Metasploit and use chosen exploit 
 
 <img width="465" height="89" alt="image" src="https://github.com/user-attachments/assets/aac92b2c-b13c-496e-99dc-7f018c291176" />
 
@@ -79,6 +79,26 @@ Gain a foothold on Nancurinir using Metasploit. Provide a series of screenshots 
 3. Detailed nmap scan on open port
 
 <img width="618" height="175" alt="image" src="https://github.com/user-attachments/assets/c7918381-94fa-4f6b-8a2e-fad5839df98b" />
+
+4. Investigate open port
+
+<img width="875" height="187" alt="image" src="https://github.com/user-attachments/assets/d465ce9d-e1f4-4f54-ad29-8452f518da97" />
+
+5. Research what we have discovered so far
+
+<img width="554" height="483" alt="image" src="https://github.com/user-attachments/assets/d9e234d7-48ba-4145-8cf7-6520b1beeb30" />
+
+6. Search under Metasploit modules
+
+<img width="623" height="56" alt="image" src="https://github.com/user-attachments/assets/b334603e-0e9a-4188-8058-8c19852e5fef" />
+
+7. Starting metasploit and using chosen exploit
+
+<img width="390" height="66" alt="image" src="https://github.com/user-attachments/assets/ebb70a5d-4d63-408b-bc9e-256abafcdbdc" />
+
+<img width="479" height="52" alt="image" src="https://github.com/user-attachments/assets/1f3be0bc-f344-479f-b76a-9990d9342818" />
+
+8. Selecting options
 
 
 ---
