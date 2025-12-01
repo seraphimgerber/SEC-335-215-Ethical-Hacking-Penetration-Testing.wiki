@@ -124,7 +124,6 @@ Gain a foothold on Nancurinir using Metasploit. Provide a series of screenshots 
 
 12. Run exploit
 
-<img width="541" height="242" alt="image" src="https://github.com/user-attachments/assets/e785c1eb-7608-41aa-a4d3-912c1a28169f" />
 
 
 
